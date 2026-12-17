@@ -401,6 +401,31 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 footer{border-top:1px solid #3A3680;margin-top:56px;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:#C9C5EE}
 footer a{color:#fff;font-weight:600}
 </style>
+<style>
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:32px}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.th{display:flex;align-items:center;gap:12px}.th span{width:12px;height:12px;border-radius:4px;flex-shrink:0}
+.th h3{margin:0;font-size:19px}.th em{margin-left:auto;font-style:normal;font-size:13px;color:var(--mut)}
+.tc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tc li{font-size:14px;background:var(--alt);border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+@media(max-width:600px){.tc{padding:18px}.tc li{font-size:13px;padding:6px 11px}}
+</style>
+<section class="band" id="tools">
+  <div class="wrap">
+    <p class="kick">Tools I write with</p>
+    <h2>My writing stack</h2>
+    <p class="lead" style="max-width:640px;color:var(--mut)">From the first keyword to the published page, and the post that promotes it.</p>
+    <div class="tools">
+      <div class="tc"><div class="th"><span style="background:#FFB4A8" aria-hidden="true"></span><h3>Research &amp; SEO</h3><em>4 tools</em></div><ul><li>Semrush</li><li>Ahrefs</li><li>Google Search Console</li><li>AlsoAsked</li></ul></div>
+      <div class="tc"><div class="th"><span style="background:#C9C3FF" aria-hidden="true"></span><h3>Writing &amp; editing</h3><em>4 tools</em></div><ul><li>Google Docs</li><li>Grammarly</li><li>Hemingway Editor</li><li>Notion</li></ul></div>
+      <div class="tc"><div class="th"><span style="background:#FFE36E" aria-hidden="true"></span><h3>Content optimization</h3><em>4 tools</em></div><ul><li>Surfer SEO</li><li>Semrush Writing Assistant</li><li>Yoast SEO</li><li>Rank Math</li></ul></div>
+      <div class="tc"><div class="th"><span style="background:#A8DCC8" aria-hidden="true"></span><h3>Publishing (CMS)</h3><em>4 tools</em></div><ul><li>WordPress</li><li>Shopify</li><li>Webflow</li><li>HubSpot</li></ul></div>
+      <div class="tc"><div class="th"><span style="background:#F7C3DD" aria-hidden="true"></span><h3>Email, social &amp; design</h3><em>4 tools</em></div><ul><li>Klaviyo</li><li>LinkedIn</li><li>Canva</li><li>Figma</li></ul></div>
+      <div class="tc"><div class="th"><span style="background:#B9D6F5" aria-hidden="true"></span><h3>AI &amp; workflow</h3><em>5 tools</em></div><ul><li>ChatGPT</li><li>Claude</li><li>Perplexity</li><li>Trello</li><li>Slack</li></ul></div>
+    </div>
+  </div>
+</section>
+
 <section class="band contact" id="contact">
   <div class="wrap">
     <div class="cbox">
